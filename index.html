@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"MovingCompany","name":"CONDU Auto Transport","description":"Auto transport broker: car shipping across the USA with licensed, insured carriers.","url":"https://condu-auto-transport.netlify.app/","telephone":"+1-689-280-9592","email":"condu.transport@gmail.com","image":"https://alvozero-ai.github.io/condu-auto-transport/img/og.jpg","logo":"https://condu-auto-transport.netlify.app/img/logo.png","address":{"@type":"PostalAddress","addressLocality":"Kissimmee","addressRegion":"FL","addressCountry":"US"},"areaServed":{"@type":"Country","name":"United States"},"sameAs":["https://www.instagram.com/condu.autosales/"],"knowsLanguage":["en","es","pt"]}
+{"@context":"https://schema.org","@type":"MovingCompany","name":"CONDU Auto Transport","description":"Auto transport broker: car shipping across the USA with licensed, insured carriers.","url":"https://condu-auto-transport.netlify.app/","telephone":"+1-689-280-9592","email":"condu.autotransport@gmail.com","image":"https://alvozero-ai.github.io/condu-auto-transport/img/og.jpg","logo":"https://condu-auto-transport.netlify.app/img/logo.png","address":{"@type":"PostalAddress","addressLocality":"Kissimmee","addressRegion":"FL","addressCountry":"US"},"areaServed":{"@type":"Country","name":"United States"},"knowsLanguage":["en","es","pt"]}
 </script>
 <style>
 :root{--gold:#d4a94e;--gold2:#f3d58c;--ink:#0a0a0a;--ink2:#141414;--txt:#f4efe4;--mut:#a69f90}
@@ -58,7 +58,7 @@ header.solid{background:rgba(10,10,10,.78);backdrop-filter:blur(14px);-webkit-ba
 .chap{position:absolute;left:clamp(18px,6vw,80px);right:clamp(18px,6vw,80px);bottom:clamp(90px,16vh,170px);opacity:0;will-change:opacity,transform;pointer-events:none}
 .chap.on{pointer-events:auto}
 .chap .k{font:700 12px Inter;letter-spacing:.32em;color:var(--gold2);margin-bottom:14px;text-transform:uppercase}
-.chap h1,.chap h2{font-size:clamp(52px,10.5vw,170px)}
+.chap h1,.chap h2{font-size:clamp(40px,11.5vw,170px)}
 .chap p{max-width:560px;margin-top:18px;font-size:clamp(16px,1.6vw,20px);color:#e8e1d2;line-height:1.5}
 .chap .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 .prog{position:absolute;right:clamp(14px,3vw,36px);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px}
@@ -141,12 +141,14 @@ details p{color:var(--mut);line-height:1.7;margin-top:12px;font-size:16px}
 .final .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
 footer{padding:50px clamp(18px,6vw,80px) 110px;border-top:1px solid #1e1e1e;display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;color:var(--mut);font-size:14.5px;line-height:1.8}
 footer b{color:var(--txt)}
-.fab{position:fixed;right:16px;bottom:16px;z-index:60;display:none}
-@media(max-width:640px){.fab{display:flex}}
+.fab{position:fixed!important;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;display:none}
+@media(max-width:640px){.fab{display:flex;opacity:0;transform:translateY(20px);pointer-events:none;transition:opacity .4s,transform .4s}.fab.show{opacity:1;transform:none;pointer-events:auto}}
 
 /* === v2 animation layer === */
 .gold{background-image:linear-gradient(100deg,var(--gold) 0%,var(--gold2) 20%,var(--gold) 40%,var(--gold2) 60%,var(--gold) 80%,var(--gold2) 100%);background-size:250% 100%;animation:sh 7s linear infinite}
 @keyframes sh{to{background-position:-250% 0}}
+.gold.sp{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:inherit;animation:none}
+.gold.sp .w>i{background-image:linear-gradient(100deg,var(--gold) 0%,var(--gold2) 20%,var(--gold) 40%,var(--gold2) 60%,var(--gold) 80%,var(--gold2) 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:sh 7s linear infinite}
 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.04em;margin-bottom:-.04em}
 .w>i{display:inline-block;font-style:normal;transform:translateY(108%);transition:transform 1.05s cubic-bezier(.16,.84,.24,1)}
 .go .w>i{transform:none}
@@ -177,6 +179,31 @@ footer b{color:var(--txt)}
 #map .pulse{fill:none;stroke:var(--gold);stroke-width:2;transform-origin:center;transform-box:fill-box;animation:pz 2.2s ease-out infinite}
 @keyframes pz{from{transform:scale(1);opacity:.9}to{transform:scale(5);opacity:0}}
 @media(max-width:640px){#map{flex:none;margin-top:28px}#map .city text{font-size:30px}#map .city circle{r:9}#map .arc{stroke-width:4.5}#map .hub text{font-size:24px!important}#map .grid{display:none}}
+
+@media(max-width:700px){
+.scene .tx,.scene.r .tx{left:20px;right:20px;top:auto;bottom:calc(88px + env(safe-area-inset-bottom));transform:none;text-align:left;max-width:none}
+.scene .veil,.scene.r .veil{background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,.15) 45%,rgba(0,0,0,.78) 66%,rgba(0,0,0,.95) 100%)}
+.scene img{object-position:var(--op,50% 50%)}
+.scene.mtop .tx{top:96px;bottom:auto}
+.scene.mtop .veil{background:linear-gradient(0deg,rgba(0,0,0,.2) 0%,rgba(0,0,0,0) 35%,rgba(0,0,0,.75) 62%,rgba(0,0,0,.92) 100%)}
+.scene h2{font-size:clamp(40px,12vw,64px);margin:10px 0 12px}
+.scene p{font-size:15.5px}
+section.pad{padding-left:20px;padding-right:20px}
+.h2{margin-bottom:34px}
+}
+
+.tcard{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(24px,4vw,60px);align-items:center;border:1px solid rgba(212,169,78,.3);border-radius:28px;padding:clamp(26px,4vw,56px);background:radial-gradient(ellipse at 100% 0%,rgba(212,169,78,.16),transparent 60%),#101010}
+.tcard p{color:var(--mut);font-size:clamp(15.5px,1.4vw,18px);line-height:1.7}
+.tr{text-align:center;border-left:1px solid rgba(212,169,78,.2);padding-left:clamp(20px,3vw,40px)}
+.stars{display:flex;gap:8px;justify-content:center}
+.stars i{width:clamp(30px,3.4vw,44px);aspect-ratio:1;background:linear-gradient(135deg,var(--gold2),var(--gold));clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);transform:scale(0) rotate(-40deg);transition:transform .7s cubic-bezier(.3,1.6,.5,1)}
+.tcard.in .stars i{transform:none}
+.tcard.in .stars i:nth-child(2){transition-delay:.12s}.tcard.in .stars i:nth-child(3){transition-delay:.24s}.tcard.in .stars i:nth-child(4){transition-delay:.36s}.tcard.in .stars i:nth-child(5){transition-delay:.48s}
+.score{font-size:clamp(64px,8vw,120px);margin-top:12px}
+.score:empty,.scount:empty{display:none}
+.slab{font:700 13px Inter;letter-spacing:.18em;text-transform:uppercase;color:var(--txt);margin-top:16px}
+.scount{color:var(--mut);margin-top:6px;font-size:15px}
+@media(max-width:800px){.tcard{grid-template-columns:1fr}.tr{border-left:0;border-top:1px solid rgba(212,169,78,.2);padding:26px 0 0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.scene img{transform:none!important}}
 </style>
 </head>
@@ -229,22 +256,22 @@ footer b{color:var(--txt)}
 </div></div>
 
 <section class="scene" aria-labelledby="s1t">
-  <div class="stick"><img src="img/rampa.webp" alt="Black SUV being loaded onto a car carrier trailer at sunset" loading="lazy"><div class="veil"></div>
+  <div class="stick"><img style="--op:38% 50%" src="img/rampa.webp" alt="Black SUV being loaded onto a car carrier trailer at sunset" loading="lazy"><div class="veil"></div>
     <div class="tx"><div class="num">01 — <span data-i="s1k">PICKUP</span></div><h2 class="big" id="s1t"><span data-i="s1a">Loaded</span> <span class="gold" data-i="s1b">with care.</span></h2><p data-i="s1p">From your home, a dealership or an auction: the carrier picks up your vehicle on the agreed date, ready for the road.</p></div>
   </div>
 </section>
 <section class="scene r" aria-labelledby="s2t">
-  <div class="stick"><img src="img/noite.webp" alt="Car carrier truck driving past a city skyline at night" loading="lazy"><div class="veil"></div>
+  <div class="stick"><img style="--op:64% 50%" src="img/noite.webp" alt="Car carrier truck driving past a city skyline at night" loading="lazy"><div class="veil"></div>
     <div class="tx"><div class="num">02 — <span data-i="s2k">ON THE ROAD</span></div><h2 class="big" id="s2t"><span data-i="s2a">We never</span> <span class="gold" data-i="s2b">lose sight.</span></h2><p data-i="s2p">We follow the trip with the driver and keep you updated by text, in English, Spanish or Portuguese.</p></div>
   </div>
 </section>
-<section class="scene" aria-labelledby="s3t">
-  <div class="stick"><img src="img/deserto.webp" alt="Car carrier truck crossing a desert highway" loading="lazy"><div class="veil"></div>
+<section class="scene mtop" aria-labelledby="s3t">
+  <div class="stick"><img style="--op:42% 50%" src="img/deserto.webp" alt="Car carrier truck crossing a desert highway" loading="lazy"><div class="veil"></div>
     <div class="tx"><div class="num">03 — <span data-i="s3k">NATIONWIDE</span></div><h2 class="big" id="s3t"><span data-i="s3a">Coast</span> <span class="gold" data-i="s3b">to coast.</span></h2><p data-i="s3p">Florida to California, Texas to New York. We connect your route to a large national network of carriers.</p></div>
   </div>
 </section>
 <section class="scene r" aria-labelledby="s4t">
-  <div class="stick"><img src="img/entrega.webp" alt="White sedan delivered to the driveway of a Florida home" loading="lazy"><div class="veil"></div>
+  <div class="stick"><img style="--op:42% 50%" src="img/entrega.webp" alt="White sedan delivered to the driveway of a Florida home" loading="lazy"><div class="veil"></div>
     <div class="tx"><div class="num">04 — <span data-i="s4k">DELIVERY</span></div><h2 class="big" id="s4t"><span data-i="s4a">Delivered</span> <span class="gold" data-i="s4b">to your door.</span></h2><p data-i="s4p">You check your car, sign the delivery receipt and pay the driver on delivery. Simple.</p></div>
   </div>
 </section>
@@ -263,6 +290,22 @@ footer b{color:var(--txt)}
       <g class="hub"><circle class="pulse" cx="870" cy="480" r="8"/><circle cx="870" cy="480" r="8"/><text x="856" y="510" text-anchor="end" style="fill:#f3d58c;font:700 16px Inter">KISSIMMEE, FL</text></g>
       <g id="trk"><rect x="-17" y="-8" width="34" height="16" rx="4" fill="#f3d58c"/><rect x="9" y="-6" width="8" height="12" rx="2" fill="#0a0a0a"/></g>
     </svg>
+  </div>
+</section>
+
+<section class="pad trust" id="trust">
+  <div class="tcard reveal">
+    <div class="tl">
+      <div class="eyebrow" data-i="tk">Trusted in the industry</div>
+      <h2 class="big h2" style="margin:14px 0 18px"><span data-i="ta">Top rated on</span> <span class="gold" data-i="tb">Central Dispatch.</span></h2>
+      <p data-i="tp">Central Dispatch is the largest vehicle transport marketplace in the United States. Carriers and shippers rate every company they work with, and CONDU has built a record of positive reviews: a serious company, with a reputation you can check.</p>
+    </div>
+    <div class="tr" aria-label="Central Dispatch rating">
+      <div class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="score big gold" id="cdScore"></div>
+      <div class="slab" data-i="tlab">Positive reviews on Central Dispatch</div>
+      <div class="scount" id="cdCount"></div>
+    </div>
   </div>
 </section>
 <section class="pad" id="how">
@@ -336,7 +379,7 @@ footer b{color:var(--txt)}
 
 <footer>
   <div><b>CONDU Auto Transport</b><br>Kissimmee, Florida<br><span data-i="ft1">Auto transport broker serving the entire USA.</span></div>
-  <div><b data-i="ft2">Contact</b><br><a href="tel:+16892809592">+1 (689) 280-9592</a><br><a href="mailto:condu.transport@gmail.com">condu.transport@gmail.com</a><br><a href="https://www.instagram.com/condu.autosales/" target="_blank" rel="noopener">@condu.autosales</a></div>
+  <div><b data-i="ft2">Contact</b><br><a href="tel:+16892809592">+1 (689) 280-9592</a><br><a href="mailto:condu.autotransport@gmail.com">condu.autotransport@gmail.com</a></div>
   <div>© <span id="yr"></span> CONDU Auto Transport</div>
 </footer>
 <a class="btn btn-g fab" href="#quote" data-i="cta1">Get a free quote</a>
@@ -358,7 +401,7 @@ whyk:"Por qué CONDU",whya:"Tu auto es",whyb:"nuestro nombre.",w1t:"Transportist
 qk:"Cotización gratis",qa:"¿A dónde va",qb:"tu auto?",qp:"Llena el formulario y envíanoslo por mensaje de texto. Te respondemos con un rango de precio basado en envíos reales en tu ruta.",qcall:"¿Prefieres hablar? Llama o escribe",
 fl1:"ZIP de recogida",fl2:"ZIP de entrega",fl3:"Vehículo (año, marca, modelo)",fl4:"¿Funciona?",yes:"Sí, enciende y anda",no:"No, no funciona",fl5:"Listo el",fl6:"Lugar de recogida",lt1:"Casa",lt2:"Concesionario",lt3:"Subasta",lt4:"Empresa",fl7:"Tu nombre",fsend:"Enviar por mensaje",fcall:"Llamar ahora",fnote:"El botón abre tus mensajes con todo lleno. Solo toca enviar.",
 faqk:"Preguntas",faqa:"Bueno",faqb:"saberlo.",q1:"¿Cómo se calcula el precio?",a1:"Revisamos cargas reales enviadas recientemente en la misma ruta con vehículos similares y te enviamos el rango de precio. El precio final depende del transportista que acepte tu carga.",q2:"¿Cuándo pago?",a2:"El flete se le paga al conductor en la entrega. Nuestra tarifa de intermediación se cobra aparte y te decimos el monto desde el principio.",q3:"¿Mi auto está asegurado durante el transporte?",a3:"Sí. Solo trabajamos con transportistas con seguro de carga activo, y lo confirmamos con el agente de seguros antes de la recogida.",q4:"¿Pueden transportar un auto que no funciona?",a4:"Sí. Avísanos que no funciona al pedir la cotización para reservar un transportista con el equipo adecuado.",q5:"¿Cuánto tarda?",a5:"Depende de la distancia y la ruta. Los viajes cortos toman unos días; de costa a costa, normalmente entre una y dos semanas. Te damos un estimado con tu cotización.",
-rk:"Red nacional",ra:"Una llamada.",rb:"Todos los estados.",rp:"Desde Kissimmee, Florida, conectamos tu auto con transportistas que recorren rutas por todo el país.",fk:"CONDU Auto Transport",fa:"Movamos",fb:"tu auto.",ft1:"Intermediario de transporte de autos en todo EE. UU.",ft2:"Contacto"},
+tk:"Confianza en el sector",ta:"Bien calificados en",tb:"Central Dispatch.",tp:"Central Dispatch es el mayor mercado de transporte de vehículos de Estados Unidos. Transportistas y clientes califican a cada empresa con la que trabajan, y CONDU tiene un historial de reseñas positivas: una empresa seria, con una reputación que puedes comprobar.",tlab:"Reseñas positivas en Central Dispatch",rk:"Red nacional",ra:"Una llamada.",rb:"Todos los estados.",rp:"Desde Kissimmee, Florida, conectamos tu auto con transportistas que recorren rutas por todo el país.",fk:"CONDU Auto Transport",fa:"Movamos",fb:"tu auto.",ft1:"Intermediario de transporte de autos en todo EE. UU.",ft2:"Contacto"},
 pt:{title:"CONDU Auto Transport | Transporte de carros em todos os EUA | Kissimmee, FL",desc:"Transporte seu carro para qualquer lugar dos EUA com a CONDU Auto Transport. Transportadoras licenciadas e com seguro, preço real de mercado e serviço porta a porta. Cotação grátis: +1 (689) 280-9592.",
 h1k:"Transporte de veículos · EUA",h1a:"Seu carro.",h1b:"Em qualquer lugar.",h1p:"Transporte de carros porta a porta nos 48 estados, com transportadoras licenciadas e com seguro.",
 h2k:"Segurança em primeiro lugar",h2a:"Só transportadoras",h2b:"verificadas.",h2p:"Conferimos a licença e o seguro de cada transportadora antes do seu carro sair do lugar.",
@@ -373,7 +416,7 @@ whyk:"Por que a CONDU",whya:"Seu carro é",whyb:"o nosso nome.",w1t:"Transportad
 qk:"Cotação grátis",qa:"Para onde vai",qb:"o seu carro?",qp:"Preencha o formulário e mande para nós por mensagem de texto. Respondemos com uma faixa de preço baseada em envios reais na sua rota.",qcall:"Prefere conversar? Ligue ou mande mensagem",
 fl1:"ZIP de retirada",fl2:"ZIP de entrega",fl3:"Veículo (ano, marca, modelo)",fl4:"Funciona?",yes:"Sim, liga e anda",no:"Não, não funciona",fl5:"Pronto em",fl6:"Local de retirada",lt1:"Residência",lt2:"Concessionária",lt3:"Leilão",lt4:"Empresa",fl7:"Seu nome",fsend:"Mandar por mensagem",fcall:"Ligar agora",fnote:"O botão abre suas mensagens com tudo preenchido. É só enviar.",
 faqk:"Dúvidas",faqa:"Bom",faqb:"saber.",q1:"Como o preço é calculado?",a1:"Olhamos cargas reais enviadas recentemente na mesma rota com veículos parecidos e mandamos a faixa de preço. O preço final depende da transportadora que aceitar a carga.",q2:"Quando eu pago?",a2:"O frete é pago ao motorista na entrega. Nossa taxa de corretagem é cobrada à parte, e informamos o valor desde o início.",q3:"Meu carro tem seguro durante o transporte?",a3:"Sim. Só trabalhamos com transportadoras com seguro de carga ativo, e confirmamos com o agente de seguros antes da retirada.",q4:"Vocês transportam carro que não funciona?",a4:"Sim. Avise que ele não funciona ao pedir a cotação, para reservarmos uma transportadora com o equipamento certo.",q5:"Quanto tempo leva?",a5:"Depende da distância e da rota. Viagens curtas levam poucos dias; de costa a costa, normalmente de uma a duas semanas. Damos uma estimativa junto com a cotação.",
-rk:"Rede nacional",ra:"Uma ligação.",rb:"Todos os estados.",rp:"De Kissimmee, na Flórida, ligamos o seu carro a transportadoras que rodam rotas pelo país inteiro.",fk:"CONDU Auto Transport",fa:"Vamos levar",fb:"o seu carro.",ft1:"Corretora de transporte de veículos em todos os EUA.",ft2:"Contato"}
+tk:"Confiança no setor",ta:"Bem avaliada no",tb:"Central Dispatch.",tp:"O Central Dispatch é o maior mercado de transporte de veículos dos Estados Unidos. Transportadoras e clientes avaliam cada empresa com quem trabalham, e a CONDU tem um histórico de avaliações positivas: empresa séria, com uma reputação que você pode conferir.",tlab:"Avaliações positivas no Central Dispatch",rk:"Rede nacional",ra:"Uma ligação.",rb:"Todos os estados.",rp:"De Kissimmee, na Flórida, ligamos o seu carro a transportadoras que rodam rotas pelo país inteiro.",fk:"CONDU Auto Transport",fa:"Vamos levar",fb:"o seu carro.",ft1:"Corretora de transporte de veículos em todos os EUA.",ft2:"Contato"}
 };
 const EN={};document.querySelectorAll('[data-i]').forEach(e=>EN[e.dataset.i]=e.textContent);
 let L='en';
@@ -386,7 +429,7 @@ function setLang(l){
   try{localStorage.setItem('condu_lang',l)}catch(e){}
   splitAll();
 }
-function splitAll(){document.querySelectorAll('.big [data-i]').forEach(sp=>{const t=sp.textContent;sp.textContent='';t.split(/(\s+)/).forEach(w=>{if(/^\s+$/.test(w)||!w){sp.appendChild(document.createTextNode(w));return}const o=document.createElement('span');o.className='w';const i=document.createElement('i');i.textContent=w;o.appendChild(i);sp.appendChild(o)})});
+function splitAll(){document.querySelectorAll('.big [data-i]').forEach(sp=>{const t=sp.textContent;sp.textContent='';sp.classList.add('sp');t.split(/(\s+)/).forEach(w=>{if(/^\s+$/.test(w)||!w){sp.appendChild(document.createTextNode(w));return}const o=document.createElement('span');o.className='w';const i=document.createElement('i');i.textContent=w;o.appendChild(i);sp.appendChild(o)})});
   document.querySelectorAll('.big').forEach(h=>{h.querySelectorAll('.w>i').forEach((i,k)=>i.style.transitionDelay=(k*.07)+'s')})}
 const qp=new URLSearchParams(location.search).get('lang');
 let saved=null;try{saved=localStorage.getItem('condu_lang')}catch(e){}
@@ -395,13 +438,17 @@ setLang(qp||saved||(T[nav]?nav:'en'));
 document.querySelectorAll('.langs button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
 document.getElementById('yr').textContent=new Date().getFullYear();
 
+/* Central Dispatch rating: fill with the REAL numbers from the CONDU profile (leave null to hide) */
+const CD_SCORE=null, CD_REVIEWS=null;
+if(CD_SCORE)document.getElementById('cdScore').textContent=CD_SCORE;
+if(CD_REVIEWS)document.getElementById('cdCount').textContent=CD_REVIEWS+' reviews';
 /* header */
 const hd=document.getElementById('hd'),topbar=document.getElementById('topbar');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const isTouch=matchMedia('(hover: none)').matches;
 /* hero frame scrub: phones get a lighter portrait crop */
 const MOB=innerWidth<820&&innerHeight>innerWidth;
-const N=MOB?72:96,OX=MOB?330:0,FW=1280,FH=720;
+const N=MOB?72:96;
 const cv=document.getElementById('cv'),cx=cv.getContext('2d',{alpha:false}),imgs=new Array(N);let loaded=0;
 const hero=document.getElementById('hero'),chaps=[...hero.querySelectorAll('.chap')],bars=[...hero.querySelectorAll('.prog b')],lb=document.getElementById('loadbar'),hint=hero.querySelector('.hint');
 hint.style.transition='opacity .4s';
@@ -417,11 +464,10 @@ function size(force){const w=innerWidth,h=innerHeight;if(!force&&w===lastW&&Math
   const d=Math.min(devicePixelRatio||1,MOB?1.5:2);cv.width=Math.round(w*d);cv.height=Math.round(h*d);draw(cur,true)}
 function near(i){i=Math.round(i);for(let k=0;k<N;k++){if(imgs[i-k])return imgs[i-k];if(imgs[i+k])return imgs[i+k]}return null}
 function draw(f,force){const fi=Math.max(0,Math.min(N-1,Math.round(f)));if(fi===last&&!force)return;const im=near(fi);if(!im)return;last=fi;
-  const W=cv.width,H=cv.height,r=Math.max(W/FW,H/FH),sw=W/r,sh=H/r;
-  const bias=W<H?0.35+0.3*(fi/(N-1)):0.5;
-  let sx=(FW-sw)*bias-OX;const iw=im.naturalWidth;
-  if(sw>iw){const r2=Math.max(W/iw,H/im.naturalHeight);cx.drawImage(im,(W-iw*r2)/2,(H-im.naturalHeight*r2)/2,iw*r2,im.naturalHeight*r2);return}
-  sx=Math.max(0,Math.min(iw-sw,sx));cx.drawImage(im,sx,(FH-sh)/2,sw,sh,0,0,W,H)}
+  const W=cv.width,H=cv.height,iw=im.naturalWidth,ih=im.naturalHeight,r=Math.max(W/iw,H/ih),sw=W/r,sh=H/r;
+  /* phones: frames are already cropped around the cab, keep it centred; desktop: follow the truck on tall windows */
+  const bias=MOB?0.64:(W<H?0.35+0.3*(fi/(N-1)):0.5);
+  cx.drawImage(im,(iw-sw)*bias,(ih-sh)/2,sw,sh,0,0,W,H)}
 function secProg(el){const r=el.getBoundingClientRect();return Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)))}
 function chapters(p){chaps.forEach((c,i)=>{const a=+c.dataset.a,b=+c.dataset.b,m=(b-a)*.18;let o=0;
   if(p>=a&&p<=b){o=Math.min(1,(p-a)/m,(b-p)/m);if(i===0&&p<a+m)o=1;if(i===chaps.length-1&&p>b-m)o=1}
@@ -438,15 +484,15 @@ function routeAnim(q){const n=arcs.length,seg=.8/n;let tk=null;
   const [a,i,t]=tk,P=a.getPointAtLength(lens[i]*t),P2=a.getPointAtLength(Math.min(lens[i],lens[i]*t+2));
   trk.setAttribute('transform','translate('+P.x+' '+P.y+') rotate('+(Math.atan2(P2.y-P.y,P2.x-P.x)*57.3)+')')}
 /* marquee driven by scroll velocity */
-const mq=document.querySelector('.marq div');let mx=0,lastY=scrollY,vel=0;
+const mq=document.querySelector('.marq div'),fab=document.querySelector('.fab'),qs=document.getElementById('quote');let mx=0,lastY=scrollY,vel=0;
 /* main loop: runs only while something is moving */
-let running=false,idleFrames=0;
+let running=false,idleFrames=0,fabUp=false;
 function tick(){
   const y=scrollY;vel=vel*.9+(y-lastY)*.1;lastY=y;
   const dh=document.documentElement.scrollHeight-innerHeight;topbar.style.transform='scaleX('+(dh>0?y/dh:0)+')';
   const p=secProg(hero);tgt=reduce?0:p*(N-1);cur+=(tgt-cur)*(MOB?.25:.18);if(Math.abs(tgt-cur)<.02)cur=tgt;
   const hr=hero.getBoundingClientRect();if(hr.bottom>0){draw(cur);chapters(p)}
-  hd.classList.toggle('solid',y>innerHeight*.5);hint.style.opacity=p>.03?0:1;
+  hd.classList.toggle('solid',y>innerHeight*.5);if(Math.abs(vel)>.4)fabUp=vel<0;fab.classList.toggle('show',fabUp&&hr.bottom<innerHeight*.5&&!(qs.getBoundingClientRect().top<innerHeight&&qs.getBoundingClientRect().bottom>0));hint.style.opacity=p>.03?0:1;
   scenes.forEach(o=>{const r=o.s.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const q=secProg(o.s);
     if(!reduce){const ins=Math.max(0,10-q*60);o.img.style.transform='scale('+(1.22-q*.22)+') translate3d(0,'+(q*-3)+'%,0)';o.img.style.clipPath='inset('+ins+'% '+ins+'% '+ins+'% '+ins+'% round '+(ins*2.4)+'px)'}
     const vis=r.top<innerHeight*.35&&q<.93;o.s.classList.toggle('in',vis);o.h.classList.toggle('go',vis)});
