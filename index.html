@@ -203,6 +203,13 @@ section.pad{padding-left:20px;padding-right:20px}
 .score:empty,.scount:empty{display:none}
 .slab{font:700 13px Inter;letter-spacing:.18em;text-transform:uppercase;color:var(--txt);margin-top:16px}
 .scount{color:var(--mut);margin-top:6px;font-size:15px}
+.badge{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:10px 16px;border-radius:99px;background:rgba(10,10,10,.55);border:1px solid rgba(212,169,78,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font:600 13.5px Inter;color:var(--txt)}
+.badge b{font:400 22px Anton,Impact,sans-serif;color:var(--gold2)}
+.badge .st{color:var(--gold);letter-spacing:2px}
+@media(max-width:420px){.badge{font-size:12px;gap:7px;padding:8px 12px}.badge .st{letter-spacing:0}}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px;border-top:1px solid rgba(212,169,78,.2);padding-top:22px}
+.kpis b{display:block;font-family:Anton,Impact,sans-serif;font-size:clamp(28px,3vw,40px);font-weight:400}
+.kpis span{display:block;font-size:12.5px;color:var(--mut);line-height:1.35;margin-top:4px}
 @media(max-width:800px){.tcard{grid-template-columns:1fr}.tr{border-left:0;border-top:1px solid rgba(212,169,78,.2);padding:26px 0 0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.scene img{transform:none!important}}
 </style>
@@ -229,6 +236,7 @@ section.pad{padding-left:20px;padding-right:20px}
       <div class="k" data-i="h1k">Auto transport · USA</div>
       <h1 class="big"><span data-i="h1a">Your car.</span><br><span class="gold" data-i="h1b">Anywhere.</span></h1>
       <p data-i="h1p">Door-to-door car shipping across all 48 states, with licensed and insured carriers.</p>
+      <a href="#trust" class="badge"><b>5.0</b><span class="st">★★★★★</span><span data-i="bdg">850 reviews on Central Dispatch</span></a>
     </div>
     <div class="chap" data-a=".27" data-b=".5">
       <div class="k" data-i="h2k">Safety first</div>
@@ -303,8 +311,13 @@ section.pad{padding-left:20px;padding-right:20px}
     <div class="tr" aria-label="Central Dispatch rating">
       <div class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
       <div class="score big gold" id="cdScore"></div>
-      <div class="slab" data-i="tlab">Positive reviews on Central Dispatch</div>
+      <div class="slab" data-i="tlab">Rating on Central Dispatch</div>
       <div class="scount" id="cdCount"></div>
+      <div class="kpis">
+        <div><b class="gold">100%</b><span data-i="k1">Payment terms met</span></div>
+        <div><b class="gold">100%</b><span data-i="k2">Would work with us again</span></div>
+        <div><b class="gold">4.9</b><span data-i="k3">Rating in the last 90 days</span></div>
+      </div>
     </div>
   </div>
 </section>
@@ -401,7 +414,7 @@ whyk:"Por qué CONDU",whya:"Tu auto es",whyb:"nuestro nombre.",w1t:"Transportist
 qk:"Cotización gratis",qa:"¿A dónde va",qb:"tu auto?",qp:"Llena el formulario y envíanoslo por mensaje de texto. Te respondemos con un rango de precio basado en envíos reales en tu ruta.",qcall:"¿Prefieres hablar? Llama o escribe",
 fl1:"ZIP de recogida",fl2:"ZIP de entrega",fl3:"Vehículo (año, marca, modelo)",fl4:"¿Funciona?",yes:"Sí, enciende y anda",no:"No, no funciona",fl5:"Listo el",fl6:"Lugar de recogida",lt1:"Casa",lt2:"Concesionario",lt3:"Subasta",lt4:"Empresa",fl7:"Tu nombre",fsend:"Enviar por mensaje",fcall:"Llamar ahora",fnote:"El botón abre tus mensajes con todo lleno. Solo toca enviar.",
 faqk:"Preguntas",faqa:"Bueno",faqb:"saberlo.",q1:"¿Cómo se calcula el precio?",a1:"Revisamos cargas reales enviadas recientemente en la misma ruta con vehículos similares y te enviamos el rango de precio. El precio final depende del transportista que acepte tu carga.",q2:"¿Cuándo pago?",a2:"El flete se le paga al conductor en la entrega. Nuestra tarifa de intermediación se cobra aparte y te decimos el monto desde el principio.",q3:"¿Mi auto está asegurado durante el transporte?",a3:"Sí. Solo trabajamos con transportistas con seguro de carga activo, y lo confirmamos con el agente de seguros antes de la recogida.",q4:"¿Pueden transportar un auto que no funciona?",a4:"Sí. Avísanos que no funciona al pedir la cotización para reservar un transportista con el equipo adecuado.",q5:"¿Cuánto tarda?",a5:"Depende de la distancia y la ruta. Los viajes cortos toman unos días; de costa a costa, normalmente entre una y dos semanas. Te damos un estimado con tu cotización.",
-tk:"Confianza en el sector",ta:"Bien calificados en",tb:"Central Dispatch.",tp:"Central Dispatch es el mayor mercado de transporte de vehículos de Estados Unidos. Transportistas y clientes califican a cada empresa con la que trabajan, y CONDU tiene un historial de reseñas positivas: una empresa seria, con una reputación que puedes comprobar.",tlab:"Reseñas positivas en Central Dispatch",rk:"Red nacional",ra:"Una llamada.",rb:"Todos los estados.",rp:"Desde Kissimmee, Florida, conectamos tu auto con transportistas que recorren rutas por todo el país.",fk:"CONDU Auto Transport",fa:"Movamos",fb:"tu auto.",ft1:"Intermediario de transporte de autos en todo EE. UU.",ft2:"Contacto"},
+bdg:"850 reseñas en Central Dispatch",tk:"Confianza en el sector",ta:"Bien calificados en",tb:"Central Dispatch.",tp:"Central Dispatch es el mayor mercado de transporte de vehículos de Estados Unidos. Transportistas y clientes califican a cada empresa con la que trabajan, y CONDU tiene un historial de reseñas positivas: una empresa seria, con una reputación que puedes comprobar.",tlab:"Calificación en Central Dispatch",k1:"Pagos cumplidos a tiempo",k2:"Volverían a trabajar con nosotros",k3:"Nota de los últimos 90 días",rk:"Red nacional",ra:"Una llamada.",rb:"Todos los estados.",rp:"Desde Kissimmee, Florida, conectamos tu auto con transportistas que recorren rutas por todo el país.",fk:"CONDU Auto Transport",fa:"Movamos",fb:"tu auto.",ft1:"Intermediario de transporte de autos en todo EE. UU.",ft2:"Contacto"},
 pt:{title:"CONDU Auto Transport | Transporte de carros em todos os EUA | Kissimmee, FL",desc:"Transporte seu carro para qualquer lugar dos EUA com a CONDU Auto Transport. Transportadoras licenciadas e com seguro, preço real de mercado e serviço porta a porta. Cotação grátis: +1 (689) 280-9592.",
 h1k:"Transporte de veículos · EUA",h1a:"Seu carro.",h1b:"Em qualquer lugar.",h1p:"Transporte de carros porta a porta nos 48 estados, com transportadoras licenciadas e com seguro.",
 h2k:"Segurança em primeiro lugar",h2a:"Só transportadoras",h2b:"verificadas.",h2p:"Conferimos a licença e o seguro de cada transportadora antes do seu carro sair do lugar.",
@@ -416,7 +429,7 @@ whyk:"Por que a CONDU",whya:"Seu carro é",whyb:"o nosso nome.",w1t:"Transportad
 qk:"Cotação grátis",qa:"Para onde vai",qb:"o seu carro?",qp:"Preencha o formulário e mande para nós por mensagem de texto. Respondemos com uma faixa de preço baseada em envios reais na sua rota.",qcall:"Prefere conversar? Ligue ou mande mensagem",
 fl1:"ZIP de retirada",fl2:"ZIP de entrega",fl3:"Veículo (ano, marca, modelo)",fl4:"Funciona?",yes:"Sim, liga e anda",no:"Não, não funciona",fl5:"Pronto em",fl6:"Local de retirada",lt1:"Residência",lt2:"Concessionária",lt3:"Leilão",lt4:"Empresa",fl7:"Seu nome",fsend:"Mandar por mensagem",fcall:"Ligar agora",fnote:"O botão abre suas mensagens com tudo preenchido. É só enviar.",
 faqk:"Dúvidas",faqa:"Bom",faqb:"saber.",q1:"Como o preço é calculado?",a1:"Olhamos cargas reais enviadas recentemente na mesma rota com veículos parecidos e mandamos a faixa de preço. O preço final depende da transportadora que aceitar a carga.",q2:"Quando eu pago?",a2:"O frete é pago ao motorista na entrega. Nossa taxa de corretagem é cobrada à parte, e informamos o valor desde o início.",q3:"Meu carro tem seguro durante o transporte?",a3:"Sim. Só trabalhamos com transportadoras com seguro de carga ativo, e confirmamos com o agente de seguros antes da retirada.",q4:"Vocês transportam carro que não funciona?",a4:"Sim. Avise que ele não funciona ao pedir a cotação, para reservarmos uma transportadora com o equipamento certo.",q5:"Quanto tempo leva?",a5:"Depende da distância e da rota. Viagens curtas levam poucos dias; de costa a costa, normalmente de uma a duas semanas. Damos uma estimativa junto com a cotação.",
-tk:"Confiança no setor",ta:"Bem avaliada no",tb:"Central Dispatch.",tp:"O Central Dispatch é o maior mercado de transporte de veículos dos Estados Unidos. Transportadoras e clientes avaliam cada empresa com quem trabalham, e a CONDU tem um histórico de avaliações positivas: empresa séria, com uma reputação que você pode conferir.",tlab:"Avaliações positivas no Central Dispatch",rk:"Rede nacional",ra:"Uma ligação.",rb:"Todos os estados.",rp:"De Kissimmee, na Flórida, ligamos o seu carro a transportadoras que rodam rotas pelo país inteiro.",fk:"CONDU Auto Transport",fa:"Vamos levar",fb:"o seu carro.",ft1:"Corretora de transporte de veículos em todos os EUA.",ft2:"Contato"}
+bdg:"850 avaliações no Central Dispatch",tk:"Confiança no setor",ta:"Bem avaliada no",tb:"Central Dispatch.",tp:"O Central Dispatch é o maior mercado de transporte de veículos dos Estados Unidos. Transportadoras e clientes avaliam cada empresa com quem trabalham, e a CONDU tem um histórico de avaliações positivas: empresa séria, com uma reputação que você pode conferir.",tlab:"Nota no Central Dispatch",k1:"Pagamentos em dia",k2:"Trabalhariam com a gente de novo",k3:"Nota dos últimos 90 dias",rk:"Rede nacional",ra:"Uma ligação.",rb:"Todos os estados.",rp:"De Kissimmee, na Flórida, ligamos o seu carro a transportadoras que rodam rotas pelo país inteiro.",fk:"CONDU Auto Transport",fa:"Vamos levar",fb:"o seu carro.",ft1:"Corretora de transporte de veículos em todos os EUA.",ft2:"Contato"}
 };
 const EN={};document.querySelectorAll('[data-i]').forEach(e=>EN[e.dataset.i]=e.textContent);
 let L='en';
@@ -427,7 +440,7 @@ function setLang(l){
   document.querySelector('meta[name=description]').content=T[l].desc;
   document.querySelectorAll('.langs button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
   try{localStorage.setItem('condu_lang',l)}catch(e){}
-  splitAll();
+  splitAll();if(window.cdCount)cdCount();
 }
 function splitAll(){document.querySelectorAll('.big [data-i]').forEach(sp=>{const t=sp.textContent;sp.textContent='';sp.classList.add('sp');t.split(/(\s+)/).forEach(w=>{if(/^\s+$/.test(w)||!w){sp.appendChild(document.createTextNode(w));return}const o=document.createElement('span');o.className='w';const i=document.createElement('i');i.textContent=w;o.appendChild(i);sp.appendChild(o)})});
   document.querySelectorAll('.big').forEach(h=>{h.querySelectorAll('.w>i').forEach((i,k)=>i.style.transitionDelay=(k*.07)+'s')})}
@@ -436,12 +449,13 @@ let saved=null;try{saved=localStorage.getItem('condu_lang')}catch(e){}
 const nav=(navigator.language||'en').slice(0,2);
 setLang(qp||saved||(T[nav]?nav:'en'));
 document.querySelectorAll('.langs button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+function cdCount(){if(CD_REVIEWS)document.getElementById('cdCount').textContent=({en:'out of 5 · based on ',es:'de 5 · basado en ',pt:'de 5 · com base em '}[L]||'')+CD_REVIEWS+({en:' reviews',es:' reseñas',pt:' avaliações'}[L]||'')}
 document.getElementById('yr').textContent=new Date().getFullYear();
 
 /* Central Dispatch rating: fill with the REAL numbers from the CONDU profile (leave null to hide) */
-const CD_SCORE=null, CD_REVIEWS=null;
-if(CD_SCORE)document.getElementById('cdScore').textContent=CD_SCORE;
-if(CD_REVIEWS)document.getElementById('cdCount').textContent=CD_REVIEWS+' reviews';
+var CD_SCORE='5.0', CD_REVIEWS=850; /* Central Dispatch scorecard read 17/12/2026 */
+if(CD_SCORE)document.getElementById('cdScore').textContent=CD_SCORE;cdCount();
+
 /* header */
 const hd=document.getElementById('hd'),topbar=document.getElementById('topbar');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
