@@ -1,14 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>https://conduautotransport.com/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://conduautotransport.com/</loc><lastmod>2026-12-18</lastmod><priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://conduautotransport.com/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://conduautotransport.com/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://conduautotransport.com/?lang=pt"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://conduautotransport.com/"/>
-    <image:image><image:loc>https://conduautotransport.com/img/og.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://conduautotransport.com/car-shipping/</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority>
+  </url>
+  <url><loc>https://conduautotransport.com/car-shipping/florida-to-new-york/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority>
+  </url>
+  <url><loc>https://conduautotransport.com/car-shipping/florida-to-new-jersey/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority>
+  </url>
+  <url><loc>https://conduautotransport.com/car-shipping/florida-to-massachusetts/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority>
+  </url>
+  <url><loc>https://conduautotransport.com/car-shipping/florida-to-pennsylvania/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority>
+  </url>
+  <url><loc>https://conduautotransport.com/car-shipping/florida-to-maryland/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority>
+  </url>
+  <url><loc>https://conduautotransport.com/car-shipping/florida-to-virginia/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority>
+  </url>
+  <url><loc>https://conduautotransport.com/car-shipping/florida-to-north-carolina/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority>
+  </url>
+  <url><loc>https://conduautotransport.com/car-shipping/florida-to-georgia/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority>
+  </url>
+  <url><loc>https://conduautotransport.com/car-shipping/florida-to-texas/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority>
+  </url>
+  <url><loc>https://conduautotransport.com/car-shipping/florida-to-illinois/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority>
+  </url>
+  <url><loc>https://conduautotransport.com/car-shipping/florida-to-ohio/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority>
+  </url>
+  <url><loc>https://conduautotransport.com/car-shipping/florida-to-michigan/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority>
+  </url>
+  <url><loc>https://conduautotransport.com/car-shipping/florida-to-california/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority>
   </url>
 </urlset>
